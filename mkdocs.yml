@@ -1,0 +1,57 @@
+site_name: Dokumentasi Platform Creator
+site_description: Dokumentasi sistem kolaborasi Tim Creative dan Creator untuk promosi buku UKOM.
+
+theme:
+  name: material
+  language: id
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Beralih ke mode gelap
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Beralih ke mode terang
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Beranda: index.md
+  - Instalasi: installation.md
+  - Konfigurasi: configuration.md
+  - Panduan Tim Creative: creative-guide.md
+  - Panduan Creator: creator-guide.md
+  - Arsitektur Sistem: architecture.md
+  - Model Data: data-model.md
+  - Alur Proses: process-flow.md
+  - Daftar Rute: routes.md
+  - Troubleshooting: troubleshooting.md
